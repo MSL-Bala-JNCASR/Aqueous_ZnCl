@@ -1,0 +1,8 @@
+#!/bin/bash
+
+export CUDA_VISIBLE_DEVICES="1"
+export OMP_NUM_THREADS=1
+export TF_INTRA_OP_PARALLELISM_THREADS=4
+export TF_INTER_OP_PARALLELISM_THREADS=2
+
+dp train input.json
